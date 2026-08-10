@@ -152,6 +152,13 @@
           "name": "激励相容",
           "description": "诚实投入成为占优策略（培训资源+推荐信），开放资源与公平契约吸引高质量被投资方进入"
         }
+      ],
+      "relations": [
+        {
+          "type": "parent",
+          "target_id": "talent-development",
+          "label": "人才培养机制（整合）"
+        }
       ]
     }
   ]

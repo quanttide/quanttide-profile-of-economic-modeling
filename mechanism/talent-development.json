@@ -135,6 +135,18 @@
           "name": "长期声誉",
           "description": "开源公共品与认证公信力：跨企业可信的人才评估维度，保障机制长期可信"
         }
+      ],
+      "relations": [
+        {
+          "type": "sub_mechanism",
+          "target_id": "contribution-based-singaling",
+          "label": "甄别子阶段"
+        },
+        {
+          "type": "sub_mechanism",
+          "target_id": "human-capital-investment",
+          "label": "培养子阶段"
+        }
       ]
     }
   ]
